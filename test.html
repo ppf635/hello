@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅游业务管理系统 - 需求问题</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .section h2 {
+            color: #555;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>旅游业务管理系统 - 需求问题</h1>
+
+    <div class="section">
+        <h2>功能需求问题</h2>
+        <ul>
+            <li>旅游团查询功能需要支持哪些条件？（截止日期、人数限额）</li>
+            <li>订金计算如何根据距出发日期的天数自动计算？</li>
+            <li>旅游申请书的信息录入需要包含哪些字段？（表2的内容）</li>
+            <li>参加者信息录入时，如何通过旅游团代码、出发日期等查询申请信息？</li>
+            <li>旅游确认书和余款交款单的生成与邮寄功能，如何区分是否全款支付？</li>
+            <li>余款支付期限的计算逻辑（出发前30天，交款单发送日到期限不足10天则延10天）如何实现？</li>
+            <li>参加者信息变更或取消、整个申请取消的业务流程如何处理？</li>
+            <li>新增加参加者视为新申请，取消或变更部分参加者时如何选定新的申请责任人？</li>
+            <li>取消手续费的计算（表3）如何自动执行？</li>
+            <li>旅游路线和活动的录入、变更、取消功能，如何记录变更历史？</li>
+            <li>旅游价格调整功能，如何设定大人、小孩价格及优惠措施，且公开后不可变更？</li>
+            <li>财务数据（订金、支付信息）的每日导出功能，如何与待开发的财务系统对接？</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>非功能需求问题</h2>
+        <ul>
+            <li>系统的响应时间要求（如查询旅游团、录入信息的响应速度）？</li>
+            <li>系统的用户权限管理（如前台员工、财务员工、路线管理员工的权限区分）？</li>
+            <li>数据的安全性如何保证（如顾客信息、支付信息的加密存储）？</li>
+            <li>系统的可用性要求（如是否需要7*24小时运行，故障恢复时间）？</li>
+            <li>系统的并发处理能力（如多个员工同时录入信息时的性能）？</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>数据需求问题</h2>
+        <ul>
+            <li>旅游团信息需要存储哪些字段（代码、名称、截止日期、人数限额、出发日期等）？</li>
+            <li>顾客申请信息的存储结构（申请责任人、参加者信息、订金金额、支付状态等）？</li>
+            <li>旅游路线和活动的历史变更记录如何存储？</li>
+            <li>财务数据（订金、支付信息）的导出格式（如CSV、Excel）？</li>
+            <li>旅游申请书、确认书、交款单的文档模板如何存储和调用？</li>
+        </ul>
+    </div>
+
+</body>
+</html>
